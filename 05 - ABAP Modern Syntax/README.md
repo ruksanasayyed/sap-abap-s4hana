@@ -43,3 +43,17 @@ The explanations and examples will be based on my own hands-on practice in SAP.
 The concepts learned in this chapter will be practiced through ABAP programs created in SAP.
 
 The source code for each exercise is available in the `src` folder.
+
+## 📖 TOPICS Learned
+
+## ✨ Inline Declarations
+
+Inline declarations allow data objects to be declared directly at the point where they are needed, instead of declaring them separately in advance.
+
+ABAP uses `DATA(...)` to declare objects inline, with the type inferred from the context.
+
+**My Understanding**
+
+Inline declarations can be used for variables, work areas and internal tables wherever the ABAP syntax supports them.
+
+**Key Takeaway:** Declare data objects closer to where they are used, making the code more concise and readable.
