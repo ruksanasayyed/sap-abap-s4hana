@@ -16,6 +16,19 @@ CDS allows developers to define reusable, semantically rich data models that can
 
 This chapter will document my understanding of CDS concepts through hands-on practice in SAP development tools.
 
-## 🛠️ Practical Work
+## 🖥️ Development Environment Setup
 
-The CDS definitions and practical exercises will be added as I progress through the topic.
+Before working with CDS Views, I learned how to configure SAP development access in Eclipse.
+
+### Practical Setup
+
+- Added a new SAP system connection in Eclipse.
+- Connected Eclipse to the SAP backend system.
+- Created a package in the SAP development environment.
+- Added the package to Favorites for easier access.
+
+**My Understanding**
+
+Eclipse provides an environment to connect to SAP backend systems and work with development objects such as CDS Views.
+
+Adding a package to Favorites makes it easier to access frequently used development packages.
